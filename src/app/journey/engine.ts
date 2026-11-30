@@ -1,3 +1,4 @@
+/* eslint-disable */
 // @ts-nocheck
 // Canvas + scroll engine, ported 1:1 from the original HTML export (imperative DOM/canvas code).
 import { SPRITES as SPR, SH, CH, BND, SIDE } from './data';
