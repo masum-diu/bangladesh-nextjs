@@ -160,8 +160,26 @@ var fsec = root.querySelector('#flow'); if (fsec) { if (typeof IntersectionObser
     raf = requestAnimationFrame(frame);
     cleanups.push(function () { cancelAnimationFrame(raf); });
     [].forEach.call(root.querySelectorAll('[data-go]'), function (btn) { on(btn, 'click', function () { var s = secs[+btn.getAttribute('data-go')]; if (s) window.scrollTo({ top: window.scrollY + s.getBoundingClientRect().top + 2, behavior: reduce ? 'auto' : 'smooth' }); }); });
-    var pmb = root.querySelector('[data-pm]'), pml = root.querySelector('[data-pmlabel]');
-    if (pmb) on(pmb, 'click', function () { pml.textContent = pml.textContent.indexOf('চলছে') > -1 ? '০:০০ / ১:৩০' : 'বার্তা চলছে… (ডেমো)'; });
+    var pmb = root.querySelector('[data-pm]');
+    var pmModal = root.querySelector('[data-pmmodal]');
+    var pmv = root.querySelector('[data-pmvideo]');
+    function openPmModal() {
+      if (!pmModal || !pmv) return;
+      pmModal.hidden = false;
+      document.documentElement.style.overflow = 'hidden';
+      try { pmv.currentTime = 0; } catch (e) {}
+      pmv.play().catch(function () {});
+    }
+    function closePmModal() {
+      if (!pmModal || !pmv) return;
+      pmModal.hidden = true;
+      document.documentElement.style.overflow = '';
+      try { pmv.pause(); } catch (e) {}
+    }
+    if (pmb) on(pmb, 'click', openPmModal);
+    [].forEach.call(root.querySelectorAll('[data-pmclose]'), function (el) { on(el, 'click', closePmModal); });
+    on(document, 'keydown', function (e) { if (e.key === 'Escape' && pmModal && !pmModal.hidden) closePmModal(); });
+    cleanups.push(function () { document.documentElement.style.overflow = ''; try { if (pmv) pmv.pause(); } catch (e) {} });
 
   return () => cleanups.forEach((f) => { try { f(); } catch (e) {} });
 }

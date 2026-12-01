@@ -20,12 +20,12 @@ function Markup({ v }: { v: ThemeVars }) {
           <p className="hs">আপনার কাছে বাংলাদেশ মানে কী?</p>
           <div className="hb"><a href="#flow" className="btn wred">ভিডিও দিন</a><button type="button" className="btn ghost" data-go="1"><span className="play"></span>প্রধানমন্ত্রীর আমন্ত্রণ</button></div></div>
         <div className="orgs hlogos"><span className="org"><img src="/logos/pmo.png" alt="প্রধানমন্ত্রীর কার্যালয়" /><span>প্রধানমন্ত্রীর<br />কার্যালয়</span></span><span className="osep"></span><span className="org"><img src="/logos/ict.png" alt="তথ্য ও যোগাযোগ প্রযুক্তি বিভাগ" /><span>তথ্য ও যোগাযোগ<br />প্রযুক্তি বিভাগ</span></span></div><p className="cue">↓</p></div><div className="ov ch pmv" data-i="1">
-          <div className="cine" role="region" aria-label="মাননীয় প্রধানমন্ত্রীর ভিডিও বার্তা, প্লেসহোল্ডার">
+          <div className="cine" role="region" aria-label="মাননীয় প্রধানমন্ত্রীর ভিডিও বার্তা">
             <span className="cglow" aria-hidden="true"></span>
-            <span className="ctag">ভিডিও বার্তা · ১:৩০</span><span className="cph">চূড়ান্ত ভিডিও আসবে</span>
+            <span className="ctag">ভিডিও বার্তা · ১:৩০</span><span className="cph">পুরো ভিডিও দেখুন</span>
             <button type="button" className="cplay" data-pm="1" aria-label="ভিডিও চালান"><span className="ctri"></span></button>
             <div className="ccap"><p className="kk">মাননীয় প্রধানমন্ত্রীর আমন্ত্রণ</p><p className="cline">সবার বাংলাদেশ গড়তে প্রধানমন্ত্রী জানতে<br />চান,<br />আপনার কাছে বাংলাদেশ মানে কী?</p></div>
-            <div className="cbar"><span className="vb-time" data-pmlabel="1">০:০০ / ১:৩০</span><span className="vb-track"><span className="vb-fill"></span></span><span className="vb-cc">সাবটাইটেল</span></div>
+            <div className="cbar"><span className="vb-time">০:০০ / ১:৩০</span><span className="vb-track"><span className="vb-fill"></span></span><span className="vb-cc">সাউন্ড অন</span></div>
           </div>
           <p className="clinks"><span>প্রতিটি উত্তর পড়া হবে</span> · <a href="#pm" onClick={(e) => e.preventDefault()}>লিখিত বার্তা পড়ুন</a></p></div><div className="ov ch L" data-i="2"><span className="sr">অনেক ছোট ছবি মিলে শহীদ মিনারের আকার, পেছনে লাল সূর্য</span><div className="bigw">১৯৫২</div><div className="tx"><p className="kk">১৯৫২</p><p className="hl"><span className="pre">বাংলাদেশ মানে</span><span className="w">মায়ের</span> <span className="w">ভাষা।</span> </p><p className="cx">এই ভাষার জন্য প্রাণ দিয়েছিলেন সালাম, বরকত, রফিক, জব্বার।</p></div></div><div className="ov ch R" data-i="3"><span className="sr">অনেক ছোট ছবি মিলে জাতীয় স্মৃতিসৌধের আকার</span><div className="bigw">১৯৭১</div><div className="tx"><p className="kk">১৯৭১</p><p className="hl"><span className="pre">বাংলাদেশ মানে</span><span className="w">স্বাধীনতা।</span> </p><p className="cx">নয় মাসের যুদ্ধ, লাখো শহীদের রক্তে পাওয়া একটা পতাকা।</p></div></div><div className="ov ch L" data-i="4"><span className="sr">অনেক ছোট ছবি মিলে জুলাই স্মৃতিস্তম্ভের আকার, মাঝের উঁচু স্তম্ভটি লাল</span><div className="bigw">জুলাই</div><div className="tx"><p className="kk">২০২৪</p><p className="hl long"><span className="pre">বাংলাদেশ মানে</span><span className="w">সবার</span> <span className="w">সমান</span> <span className="w">অধিকার।</span> </p><p className="cx">জুলাইয়ে আবু সাঈদ, মুগ্ধসহ শত শত তরুণ বুক পেতে দাঁড়িয়েছিলেন। ৩৬ জুলাই দেশ আবার মানুষের হলো।</p></div></div><div className="ov ch R" data-i="5"><span className="sr">অনেক ছোট ছবি মিলে জাতীয় সংসদ ভবনের আকার</span><div className="bigw">২০২৬</div><div className="tx"><p className="kk">২০২৬</p><p className="hl long"><span className="pre">বাংলাদেশ মানে</span><span className="w">নিজের</span> <span className="w">ভোট</span> <span className="w">নিজে দেওয়া।</span> </p><p className="cx">মানুষের ভোটে আবার বসেছে জাতীয় সংসদ।</p></div></div><div className="ov ch L neu" data-i="6"><span className="sr">অনেক ছোট ছবি মিলে বাংলাদেশের মানচিত্র</span><div className="bigw">স্বপ্ন</div><div className="tx"><p className="kk">আগামী</p><p className="hl long"><span className="pre">বাংলাদেশ মানে</span><span className="w">কোটি</span> <span className="w">মানুষের</span> <span className="w">স্বপ্ন।</span> </p><p className="cx">সবার স্বপ্ন মিলেই আগামীর বাংলাদেশ।</p></div></div><div className="ov ch L last" data-i="7"><span className="sr">অনেক ছোট ছবি মিলে একটি বৃত্ত</span><div className="tx"><p className="hl long"><span className="w">আর</span> <span className="w">আপনার</span> <span className="w">কাছে</span> <span className="w">বাংলাদেশ</span> <span className="w">মানে</span> <span className="w">কী?</span> </p><p className="cx">আপনার কথা ছাড়া সবার বাংলাদেশ অসম্পূর্ণ।</p><p className="how">২ মিনিটের একটা ভিডিও পাঠান · ২৪ ডিসেম্বর পর্যন্ত</p><div className="hb endb"><a href="#flow" className="btn red">ভিডিও দিন</a></div><p className="tagl">আমার আগে আমরা</p></div></div></div>
       <nav className="rail" aria-label="অধ্যায়" hidden><button type="button" className="rl" data-go="0">প্রশ্ন</button><button type="button" className="rl" data-go="1">আমন্ত্রণ</button><button type="button" className="rl" data-go="2">১৯৫২</button><button type="button" className="rl" data-go="3">১৯৭১</button><button type="button" className="rl" data-go="4">জুলাই ২০২৪</button><button type="button" className="rl" data-go="5">সংসদ ২০২৬</button><button type="button" className="rl" data-go="6">স্বপ্ন</button><button type="button" className="rl" data-go="7">আপনার পালা</button></nav><div className="prog"><i></i></div>
@@ -53,7 +53,15 @@ function Markup({ v }: { v: ThemeVars }) {
           </div>
           <span className="ft-links">নমুনা ছবি: এআই দিয়ে তৈরি · <a href="#rules">নিয়মাবলি</a> · <a href="#privacy">গোপনীয়তা</a></span>
         </footer>
-      </main></div>
+      </main>
+      <div className="pm-modal" data-pmmodal="1" hidden>
+        <div className="pm-modal-backdrop" data-pmclose="1"></div>
+        <div className="pm-modal-box" role="dialog" aria-modal="true" aria-label="মাননীয় প্রধানমন্ত্রীর ভিডিও বার্তা">
+          <button type="button" className="pm-modal-close" data-pmclose="1" aria-label="বন্ধ করুন">×</button>
+          <video className="pm-modal-video" data-pmvideo="1" src="/video/pm-video.mp4" controls playsInline preload="metadata"></video>
+        </div>
+      </div>
+      </div>
   );
 }
 export default memo(Markup);
