@@ -22,7 +22,7 @@ export default function FlowView({ v }: { v: any }) {
       
       {v.s0 && (<>
       <h3 style={{ margin: "0 0 4px", fontSize: "clamp(24px,2.4vw,30px)", fontWeight: "800", lineHeight: "1.1" }}>আপনার পরিচয়</h3>
-      <p style={{ margin: "0 0 14px", fontSize: "15px", opacity: ".7" }}>শুরুতে কয়েকটি তথ্য দিন। জাতীয় পরিচয়পত্র এখন লাগবে না।<span style={{ color: `${v.accent}`, fontWeight: "800" }}>*</span></p>
+      <p style={{ margin: "0 0 14px", fontSize: "15px", opacity: ".7" }}>শুরুতে কয়েকটি তথ্য দিন। বাংলাদেশের মোবাইল নম্বর লাগবে।<span style={{ color: `${v.accent}`, fontWeight: "800" }}>*</span></p>
       <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
       <label style={{ display: "flex", flexDirection: "column", gap: "6px", fontSize: "14px", fontWeight: "600" }}>আপনার নাম
       <input type="text" autoComplete="name" value={v.name} onChange={v.setName} style={{ font: "inherit", fontSize: "18px", fontWeight: "400", minHeight: "44px", padding: "0 14px", borderRadius: "12px", border: `2px solid ${v.line}`, background: "transparent", color: `${v.ink}`, boxSizing: "border-box", width: "100%" }} />
@@ -34,7 +34,7 @@ export default function FlowView({ v }: { v: any }) {
       <label style={{ display: "flex", flexDirection: "column", gap: "6px", fontSize: "15px", fontWeight: "600" }}>মোবাইল নম্বর
       <span style={{ display: "flex", alignItems: "stretch", borderRadius: "14px", border: `2px solid ${v.line}`, overflow: "hidden" }}>
       <span style={{ display: "grid", placeItems: "center", padding: "0 14px", fontSize: "18px", fontWeight: "600", background: `${v.tint}` }}>+৮৮</span>
-      <input type="tel" inputMode="numeric" autoComplete="tel-national" value={v.phone} onChange={v.setPhone} placeholder="01XXXXXXXXX" style={{ flex: "1", minWidth: "0", font: "inherit", fontSize: "20px", fontWeight: "400", letterSpacing: "1px", minHeight: "44px", padding: "0 14px", border: "0", background: "transparent", color: `${v.ink}` }} />
+      <input type="tel" inputMode="numeric" autoComplete="tel-national" value={v.phone} onChange={v.setPhone} placeholder="০১XXXXXXXXX" style={{ flex: "1", minWidth: "0", font: "inherit", fontSize: "20px", fontWeight: "400", letterSpacing: "1px", minHeight: "44px", padding: "0 14px", border: "0", background: "transparent", color: `${v.ink}` }} />
       </span>
       <span style={{ fontSize: "14px", fontWeight: "400", opacity: ".7" }}>পরের ধাপে এই নম্বরে একটি কোড যাবে।</span>
       </label>
@@ -46,7 +46,7 @@ export default function FlowView({ v }: { v: any }) {
       </div>
       </>)}
       <p style={{ display: "flex", gap: "8px", alignItems: "center", margin: "0", fontSize: "14px", opacity: ".7" }}><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V7a4 4 0 0 1 8 0v4" /></svg>আপনার তথ্য শুধু এই উদ্যোগের কাজে ব্যবহার হবে।</p>
-      <p style={{ margin: "0", fontSize: "13px", opacity: ".75" }}><span style={{ color: `${v.accent}`, fontWeight: "800" }}>*</span> নির্বাচিত হলে তখন জাতীয় পরিচয়পত্র লাগবে।</p>
+      <p style={{ margin: "0", fontSize: "13px", opacity: ".75" }}><span style={{ color: `${v.accent}`, fontWeight: "800" }}>*</span>নির্বাচিত হলে জাতীয় পরিচয়পত্র বা জন্মনিবন্ধন সনদ লাগবে।</p>
       </div>
       </>)}
       
