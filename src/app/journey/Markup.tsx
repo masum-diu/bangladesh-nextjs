@@ -11,7 +11,7 @@ function Markup({ v }: { v: ThemeVars }) {
   return (
     <div className="jr" id="root" style={{ "--fg": `${v.fg}`, "--dim": `${v.dim}`, "--dim2": `${v.dim2}`, "--line": `${v.line}`, "--glass": `${v.glass}`, "--halo": `${v.halo}`, "--halo2": `${v.halo2}`, "--kk": `${v.kk}`, "--bgs": `${v.bgs}`, "--bg0": `${v.bgs}` } as React.CSSProperties}>
       <canvas className="cv" aria-hidden="true"></canvas><div className="grain"></div><div className="vig"></div>
-      <header className="top"><span className="brand">সবার বাংলাদেশ</span><span style={{ display: "flex", alignItems: "center" }}>
+      <header className="top"><span className="brand">সবার বাংলাদেশ</span><span className="top-actions">
         <button type="button" className="tg" onClick={v.onToggle} aria-label={v.themeLabel}><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg></button>
         <a href="#flow" className="btn white">ভিডিও দিন</a></span></header>
       <div className="ovs"><div className="ov hero" data-i="0">
@@ -39,10 +39,10 @@ function Markup({ v }: { v: ThemeVars }) {
           <div className="gfoot"><ul className="gr"><li>একাধিক ভিডিও দেওয়া যাবে, একই ভিডিও বারবার নয়</li><li>আমাদের দল প্রতিটা ভিডিও দেখবে</li><li><a href="#rules" className="grlink">নিয়ম ও শর্তগুলো দেখুন</a></li></ul><a href="#flow" className="btn red gcta">ভিডিও দিন</a></div>
         </div></section>
         <section id="flow" className="flow"><div className="fl">
-          <div style={{ flex: "1 1 360px", minWidth: "0" }}><p className="kk" style={{ marginBottom: "12px" }}>এবার আপনার পালা</p><h2 style={{ margin: "0", fontWeight: "800", fontSize: "clamp(40px,5vw,72px)", lineHeight: "1.08" }}>একটা ভিডিওতে বলুন</h2>
-            <p style={{ margin: "18px 0 0", fontSize: "17px", lineHeight: "1.7", opacity: ".75" }}>মোবাইলটা হাতে নিন, মনের কথাটা বলে ফেলুন। ভিডিও পাঠান ২৪ ডিসেম্বরের মধ্যে।</p>
+          <div className="flow-copy"><p className="kk" style={{ marginBottom: "12px" }}>এবার আপনার পালা</p><h2 className="flow-title">একটা ভিডিওতে বলুন</h2>
+            <p className="flow-sub">মোবাইলটা হাতে নিন, মনের কথাটা বলে ফেলুন। ভিডিও পাঠান ২৪ ডিসেম্বরের মধ্যে।</p>
             <p className="flow-note">অংশগ্রহণকারীদের মধ্য থেকে নির্বাচিতদের সঙ্গে নতুন বছরের প্রথম দিন কাটাবেন প্রধানমন্ত্রী।</p></div>
-          <div style={{ flex: "1 1 420px", minWidth: "0", display: "flex", justifyContent: "center" }}><Flow></Flow></div>
+          <div className="flow-form"><Flow></Flow></div>
         </div></section>
 
         <footer className="ft">

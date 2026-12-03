@@ -101,7 +101,7 @@ var fsec = root.querySelector('#flow'); if (fsec) { if (typeof IntersectionObser
       if (now - lastAct > 4000 && root.dataset.idle === '1') { raf = requestAnimationFrame(frame); return; }
       root.dataset.idle = (now - lastAct > 4000) ? '1' : '0';
       var st = state(), i = st.i, p = st.p, last = CH.length - 1;
-      var hold = 0.62, T = i < last ? Math.max(0, (p - hold) / (1 - hold)) : 0;
+      var hold = i === 0 ? 0.2 : 0.62, T = i < last ? Math.max(0, (p - hold) / (1 - hold)) : 0;
       var dtS = Math.min(0.05, (now - (frame.lt || now)) / 1000); frame.lt = now;
       var Tt = (now - lastAct > 220) ? (T > 0.5 ? 1 : 0) : T;
       if (frame.Ts === undefined || Math.abs(T - frame.Ts) > 0.6) frame.Ts = T; frame.Ts += (Tt - frame.Ts) * Math.min(1, dtS * 5); T = frame.Ts;
