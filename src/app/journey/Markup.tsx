@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element -- static HTML export markup; keep <img> for CSS layout */
 // Generated from the original HTML export (static page markup). Edit freely.
 import React, { memo } from 'react';
 import Flow from './Flow';

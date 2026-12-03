@@ -10,7 +10,10 @@ const isBrowser = () => typeof window !== 'undefined' && !!window.localStorage;
 
 export const cacheKeyForPath = (path: string) => `${CACHE_PREFIX}${path}`;
 
-export const ttlForPath = (_path: string) => SETTINGS_TTL_MS;
+export const ttlForPath = (_path: string) => {
+  void _path;
+  return SETTINGS_TTL_MS;
+};
 
 export const readApiCache = <T>(path: string): CacheEntry<T> | null => {
   if (!isBrowser()) return null;
